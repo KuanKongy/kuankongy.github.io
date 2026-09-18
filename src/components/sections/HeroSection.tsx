@@ -63,7 +63,7 @@ export default function HeroSection() {
           </button>
 
           <a
-            href="https://drive.google.com/file/d/14oTBXBsqk1k9xeKrHCXZTeOLP-AtxBF4/view?usp=sharing"
+            href="https://www.overleaf.com/project/6af90b6375d38443bdec8d63/share#0fc71eb3d3261b8c0aa2bcecb0dd186f960f7cc934b25314"
             target="_blank"
             rel="noreferrer"
             className="hover-lift group relative inline-flex rounded-full bg-gradient-to-r from-accent-violet to-accent-fuchsia p-[2px] shadow-[0_0_16px_rgba(167,139,250,0.25)] hover:shadow-[0_0_26px_rgba(217,70,239,0.5)]"
