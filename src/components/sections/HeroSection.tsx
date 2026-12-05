@@ -63,9 +63,9 @@ export default function HeroSection() {
           </button>
 
           <a
-            href="https://www.overleaf.com/project/6af90b6375d38443bdec8d63/share#0fc71eb3d3261b8c0aa2bcecb0dd186f960f7cc934b25314"
+            href="/Nam_Le_Resume.pdf"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="hover-lift group relative inline-flex rounded-full bg-gradient-to-r from-accent-violet to-accent-fuchsia p-[2px] shadow-[0_0_16px_rgba(167,139,250,0.25)] hover:shadow-[0_0_26px_rgba(217,70,239,0.5)]"
           >
             <span className="flex items-center gap-2 rounded-full bg-[color:var(--page-bg)] px-6 py-2.5 font-mono text-sm font-semibold text-ink transition duration-200 group-hover:bg-transparent group-hover:text-white">
